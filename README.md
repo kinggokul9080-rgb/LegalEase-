@@ -1,0 +1,2 @@
+# LegalEase-
+Ai application 
